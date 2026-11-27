@@ -20,7 +20,7 @@ footer{color:var(--muted);font-size:13px;text-align:center;margin-top:20px}
 </style>
 </head><body><main><div class="card">
 <h1>Status Saver privacy policy</h1>
-<p class="meta">Last updated: 21 November 2026. Applies to Status Saver – Video &amp; Image Saver (<code>com.marfascollection.statussaver.savestatus</code>), published by Playmax.</p>
+<p class="meta">Last updated: 28 November 2026. Applies to Status Saver – Video &amp; Image Saver (<code>com.marfascollection.statussaver.savestatus</code>), published by Playmax.</p>
 
 <p>Status Saver helps you view and save the photo and video statuses that your contacts shared and that are already stored on your phone by your messaging app. This page explains what the app does with your data.</p>
 
@@ -28,21 +28,25 @@ footer{color:var(--muted);font-size:13px;text-align:center;margin-top:20px}
 
 <h2>Files on your phone</h2>
 <ul>
-<li>On Android 11 and newer, the app only reads the one status folder that <b>you</b> choose with the Android folder picker ("Use this folder" → "Allow"). It does not ask for access to all files.</li>
+<li>On Android 11 and newer, <b>you</b> grant access to the <code>Android/media</code> folder with the Android system folder picker ("Use this folder" → "Allow"). Inside it, the app only reads the status folders of the messaging apps. It does not ask for access to all files.</li>
 <li>On Android 10 and older, the app asks for the storage permission to read the same status folder and to save files.</li>
 <li>Statuses you save are copied to your phone's gallery (Pictures/StatusSaver and Movies/StatusSaver). They are never uploaded to us. We do not have servers that receive your photos or videos.</li>
 <li>You can remove the folder access at any time from Android Settings, or by uninstalling the app.</li>
 </ul>
 
 <h2>Information collected by third-party services</h2>
-<p>The app uses these Google services, which may collect information as described in their own policies:</p>
+<p>The app uses the services below, which may collect information as described in their own policies:</p>
 <ul>
 <li><b>Google AdMob</b> – shows ads. It may use your device's advertising ID, approximate location from your IP address, and app interaction data to show and measure ads. In regions where consent is needed, you are asked first through Google's consent form, and you can change your choice later.</li>
-<li><b>Ad mediation partners</b> – through AdMob mediation, ads may also be served by Meta Audience Network, AppLovin, Unity Ads, Pangle (ByteDance), Mintegral and ironSource (Unity). These partners may receive the advertising ID, IP address, device information and ad interaction data to show and measure ads, under their own privacy policies.</li>
+<li><b>Ad mediation partners</b> – through AdMob mediation, ads may also be served by Meta Audience Network, AppLovin, Unity Ads, Pangle (ByteDance), Mintegral, ironSource (Unity), DT Exchange (Digital Turbine), Liftoff Monetize (Vungle), Bigo Ads, InMobi and Moloco. These partners may receive the advertising ID, IP address, device information and ad interaction data to show and measure ads, under their own privacy policies.</li>
 <li><b>Firebase Analytics, Remote Config, Cloud Messaging and Crashlytics</b> – app usage statistics, app settings and crash reports (device model, Android version, crash logs). These do not include your statuses or files.</li>
+<li><b>AppsFlyer</b> – attribution and analytics: tells us which ad or link led to an install and how the app is used. It may receive the advertising ID and other device identifiers, device information (model, Android version, language, network), IP address (and approximate location derived from it), the Google Play install referrer, app integrity signals, in-app events (for example saving, reposting or sharing a status, viewing the premium offer, ad revenue and purchases with their value) and the push notification token (to measure uninstalls). It never receives your statuses or files. Where consent is required, your choice in the consent form is passed on, and AppsFlyer is not started without consent to store and access information on your device.</li>
 <li><b>Google Play Billing</b> – handles the optional "Remove all ads" subscription. Payment details are handled by Google Play; we never see your card details.</li>
 </ul>
-<p>Links: <a href="https://policies.google.com/privacy">Google Privacy Policy</a>, <a href="https://policies.google.com/technologies/ads">How Google uses data in ads</a>, <a href="https://firebase.google.com/support/privacy">Firebase privacy</a>.</p>
+<p>Links: <a href="https://policies.google.com/privacy">Google Privacy Policy</a>, <a href="https://policies.google.com/technologies/ads">How Google uses data in ads</a>, <a href="https://firebase.google.com/support/privacy">Firebase privacy</a>, <a href="https://www.appsflyer.com/legal/services-privacy-policy/">AppsFlyer services privacy policy</a>.</p>
+
+<h2>Push notifications</h2>
+<p>To send notifications, Firebase Cloud Messaging creates a push token for your installation and subscribes it to general and language topics. The token is also shared with AppsFlyer to measure uninstalls. You can turn notifications off at any time in the app (Settings → Notification) or in Android Settings.</p>
 
 <h2>Subscriptions</h2>
 <p>"Remove All Ads" is an auto-renewing subscription. You can cancel any time in Google Play → Payments &amp; subscriptions. Ads stop while the subscription is active.</p>
